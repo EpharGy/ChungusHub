@@ -19,20 +19,8 @@ that layer with it, and none of them drags the others.
 pushed** and does not fast-forward. Clone it or `git reset --hard origin/deploy`; `git pull`
 is the one thing that will not work.
 
-## Waiting on upstream
-
-Open pull requests from this fork. A row leaves this table when its pull request is merged or
-closed.
-
-| Pull request | Branch | What it offers |
-|---|---|---|
-| [#94](https://github.com/patcireamo/ChungusHub/pull/94) | `feature/text-popout` | Open any multi-line field in a large editor |
-| [#102](https://github.com/patcireamo/ChungusHub/pull/102) | `feature/delete-confirm-gesture` | Press twice instead of holding to confirm a big delete |
-| [#104](https://github.com/patcireamo/ChungusHub/pull/104) | `feature/new-chat-replace` | Choose whether New chat keeps or deletes the current chat |
-| [#105](https://github.com/patcireamo/ChungusHub/pull/105) | `fix/lorebook-popover-edge` | Keep the editors' Lorebooks popover on a narrow screen |
-| [#106](https://github.com/patcireamo/ChungusHub/pull/106) | `feature/code-copy` | Copy button and line wrapping on code blocks |
-| [#107](https://github.com/patcireamo/ChungusHub/pull/107) | `feature/memory-new-chats` | Start new chats with memory already on |
-| [#108](https://github.com/patcireamo/ChungusHub/pull/108) | `feature/memory-episode-actions` | Jump to a summary's turns, and redo one summary |
+Open pull requests from this fork are listed in the
+[README](README.md#waiting-on-upstream).
 
 ## Features
 

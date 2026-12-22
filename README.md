@@ -19,6 +19,62 @@ ChungusHub is under active development. So there might be some rough edges. Plea
 
 </div>
 
+<!-- fork:start -->
+## About this fork
+
+This is [EpharGy's fork](https://github.com/EpharGy/ChungusHub) of
+[patcireamo/ChungusHub](https://github.com/patcireamo/ChungusHub). It is upstream plus the
+features below, and is kept current with it. Everything outside this section is upstream's own
+README, so **the downloads above are upstream's builds and do not include these additions**.
+
+### What it adds
+
+- **Story tools:** EchoChamber, a floating audience that reacts to each turn. Chorus, which gives characters wants of their own. Frameworks, which put facts such as the story's date into the prompt.
+- **Images:** pictures generated inside replies by your own ComfyUI server, and a floating gallery window.
+- **Writing:** a per-chat notepad, a large pop-out editor for any multi-line field, and random and dice macros.
+- **Chat and memory:** a copy button on code blocks, a choice to keep or delete the old chat when starting a new one, an option to start new chats with memory on, and actions on single memory summaries.
+- **Everything else:** press twice to confirm a delete, a lorebook popover that fits a phone, and a Docker setup.
+
+**[FORK.md](FORK.md)** describes each one, names its branch, and covers running the fork in Docker.
+
+### Waiting on upstream
+
+These are open pull requests to the original project. A row goes when its pull request is merged
+or closed.
+
+| Pull request | Branch | What it offers |
+|---|---|---|
+| [#94](https://github.com/patcireamo/ChungusHub/pull/94) | `feature/text-popout` | Open any multi-line field in a large editor |
+| [#102](https://github.com/patcireamo/ChungusHub/pull/102) | `feature/delete-confirm-gesture` | Press twice instead of holding to confirm a big delete |
+| [#104](https://github.com/patcireamo/ChungusHub/pull/104) | `feature/new-chat-replace` | Choose whether New chat keeps or deletes the current chat |
+| [#105](https://github.com/patcireamo/ChungusHub/pull/105) | `fix/lorebook-popover-edge` | Keep the editors' Lorebooks popover on a narrow screen |
+| [#106](https://github.com/patcireamo/ChungusHub/pull/106) | `feature/code-copy` | Copy button and line wrapping on code blocks |
+| [#107](https://github.com/patcireamo/ChungusHub/pull/107) | `feature/memory-new-chats` | Start new chats with memory already on |
+| [#108](https://github.com/patcireamo/ChungusHub/pull/108) | `feature/memory-episode-actions` | Jump to a summary's turns, and redo one summary |
+
+### Getting and updating it
+
+```sh
+git clone https://github.com/EpharGy/ChungusHub.git
+```
+
+The default branch, `deploy`, is rebuilt and force pushed, so `git pull` will not update it. Use
+the following instead, which discards local edits to tracked files:
+
+```sh
+git fetch origin
+git reset --hard origin/deploy
+```
+
+`main` is an unmodified copy of upstream.
+
+### Contributing
+
+If a change would work in the original project, please send it
+[there](https://github.com/patcireamo/ChungusHub). If it builds on something only this fork has,
+open it here against that feature's branch, not `deploy`: a rebuild would erase it.
+<!-- fork:end -->
+
 <h2 align="center">Showcase</h2>
 
 <h3 align="center">Backgrounds & Ambient Effects</h3>
