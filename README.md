@@ -51,6 +51,7 @@ or closed.
 | [#106](https://github.com/patcireamo/ChungusHub/pull/106) | `feature/code-copy` | Copy button and line wrapping on code blocks |
 | [#107](https://github.com/patcireamo/ChungusHub/pull/107) | `feature/memory-new-chats` | Start new chats with memory already on |
 | [#108](https://github.com/patcireamo/ChungusHub/pull/108) | `feature/memory-episode-actions` | Jump to a summary's turns, and redo one summary |
+| [#109](https://github.com/patcireamo/ChungusHub/pull/109) | `feature/connection-override` | One switch that sends every model call to a single connection |
 
 ### Getting and updating it
 
