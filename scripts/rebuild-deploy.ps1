@@ -142,7 +142,9 @@ $Topics = @(
     'feature/memory-episode-actions',
     # Per-character wants, read after each reply and spliced into the next prompt. Its
     # panel consumes the floating shell, so it must stay below feature/floating-window.
-    'feature/chorus'
+    'feature/chorus',
+    # One connection that serves every model call while its switch is on. Stands alone.
+    'feature/connection-override'
 )
 
 # Topics that exist on this machine and the NAS ONLY, merged ON TOP OF `deploy` to make
