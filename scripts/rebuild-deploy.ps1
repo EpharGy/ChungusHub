@@ -136,6 +136,10 @@ $Topics = @(
     'fix/lorebook-popover-edge',
     # Turns Chat Memory on in every new chat when Settings asks for it. Stands alone.
     'feature/memory-new-chats',
+    # Memory panel: each summary's turn span jumps to its first turn, and a Redo button
+    # re-reads one summary. Touches files frameworks and memory-new-chats also touch;
+    # trial merges against both were clean.
+    'feature/memory-episode-actions',
     # Per-character wants, read after each reply and spliced into the next prompt. Its
     # panel consumes the floating shell, so it must stay below feature/floating-window.
     'feature/chorus'
