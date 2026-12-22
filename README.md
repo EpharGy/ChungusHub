@@ -33,7 +33,7 @@ README, so **the downloads above are upstream's builds and do not include these 
 - **Images:** pictures generated inside replies by your own ComfyUI server, and a floating gallery window.
 - **Writing:** a per-chat notepad, a large pop-out editor for any multi-line field, and random and dice macros.
 - **Chat and memory:** a copy button on code blocks, a choice to keep or delete the old chat when starting a new one, an option to start new chats with memory on, and actions on single memory summaries.
-- **Everything else:** press twice to confirm a delete, a lorebook popover that fits a phone, and a Docker setup.
+- **Everything else:** one switch that puts a single connection in charge of every model call, press twice to confirm a delete, a lorebook popover that fits a phone, and a Docker setup.
 
 **[FORK.md](FORK.md)** describes each one, names its branch, and covers running the fork in Docker.
 
